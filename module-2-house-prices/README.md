@@ -2,7 +2,7 @@
 
 **Автор:** Гаврилов Виктор Александрович, группа АСОиУбз-23-2  
 **Дисциплина:** Машинное обучение (продвинутый уровень)  
-**Дата сдачи:** 2026-10-06  
+**Дата сдачи:** 2026-12-15  
 **Датасет:** [Kaggle: House Prices - Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques)  
 
 ---
