@@ -1,8 +1,11 @@
 # 🚢 Module 1 — Spaceship Titanic: EDA + бинарная классификация
 
 **Автор:** Гаврилов Виктор Александрович, группа АСОиУбз-23-2  
+
 **Дисциплина:** Машинное обучение (продвинутый уровень)  
+
 **Дата сдачи:** 2026-12-15  
+
 **Датасет:** [Spaceship Titanic (Kaggle Competition)](https://www.kaggle.com/c/spaceship-titanic)  
 
 ---
