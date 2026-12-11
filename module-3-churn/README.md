@@ -1,8 +1,11 @@
 # 📉 Module 3 — Customer Churn: Ансамблевые методы и интерпретация
 
 **Автор:** Гаврилов Виктор Александрович, группа АСОиУбз-23-2
+
 **Дисциплина:** Машинное обучение (продвинутый уровень)  
+
 **Дата сдачи:** 2026-12-15  
+
 **Датасет:** [Kaggle: Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM Sample Data Sets)  
 
 ---
